@@ -358,7 +358,7 @@ export default function App() {
 
         {/* Footer */}
         <footer className="mt-20 py-8 border-t border-gold/10 text-center opacity-50 text-xs">
-          <p>© 2026 RegEx • Theory of Automation & Formal Languages Project</p>
+          <p>© 2026 RegEx • Theory of Automata & Formal Languages Project</p>
         </footer>
       </div>
     </div>
