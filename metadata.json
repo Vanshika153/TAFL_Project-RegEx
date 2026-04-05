@@ -1,0 +1,5 @@
+{
+  "name": "RegEx Theory Lab",
+  "description": "A comprehensive tool for Regular Expression analysis, string generation, and equivalence verification in Theory of Computation.",
+  "requestFramePermissions": []
+}

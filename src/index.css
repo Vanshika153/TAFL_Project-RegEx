@@ -1,0 +1,29 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-darkblue: #4B0B4B;
+  --color-gold: #FFCCCC;
+  --color-gold-light: #FFCCCC;
+}
+
+@layer base {
+  body {
+    @apply transition-colors duration-300;
+  }
+}
+
+.dark {
+  background-color: var(--color-darkblue);
+  color: var(--color-gold-light);
+}
+
+.light {
+  background-color: var(--color-gold-light);
+  color: var(--color-darkblue);
+}
+
+.markdown-body {
+  @apply prose prose-slate dark:prose-invert max-w-none;
+}
